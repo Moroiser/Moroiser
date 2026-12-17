@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 280" width="1280" height="280" role="img" aria-label="Morois — Open Science & Agent-Neutral Personal Infrastructure">
+  <defs>
+    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080E1A"/>
+      <stop offset="52%" stop-color="#101B33"/>
+      <stop offset="100%" stop-color="#0B2238"/>
+    </linearGradient>
+    <radialGradient id="pGlow" cx="82%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <pattern id="pGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="2" y="2" width="1276" height="276" rx="18" fill="url(#pBg)" stroke="#1E3A5F" stroke-width="2"/>
+  <rect x="2" y="2" width="1276" height="276" rx="18" fill="url(#pGrid)"/>
+  <rect x="2" y="2" width="1276" height="276" rx="18" fill="url(#pGlow)"/>
+
+  <rect x="56" y="42" width="88" height="4" rx="2" fill="url(#pAccent)"/>
+  <text x="56" y="108" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2" fill="#F8FAFC">Morois</text>
+  <text x="56" y="150" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#7DD3FC">Agent-Neutral Continuity · Modular Workbench · Open Science</text>
+  <text x="56" y="186" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#CBD5E1">Building composable, vendor-neutral infrastructure for multi-AI collaboration</text>
+  <text x="56" y="208" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#CBD5E1">and rigorous scientific Agent Skills — designed to outlast any single model.</text>
+
+  <g transform="translate(835, 42)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <rect x="0" y="0" width="389" height="196" rx="14" fill="#0B1528" stroke="#1E3A5F" stroke-width="1.2"/>
+    <text x="20" y="30" font-size="11" font-weight="700" fill="#93C5FD">FLAGSHIP PILLARS</text>
+    <rect x="20" y="46" width="349" height="42" rx="9" fill="#112340" stroke="#6366F1" stroke-opacity="0.5"/>
+    <text x="34" y="64" font-size="12" font-weight="700" fill="#E0E7FF">super-agent</text>
+    <text x="34" y="80" font-size="10.5" fill="#94A3B8">ANECA Continuity · MCP · DSH/AIHOT Modular</text>
+
+    <rect x="20" y="98" width="349" height="42" rx="9" fill="#0F2532" stroke="#34D399" stroke-opacity="0.5"/>
+    <text x="34" y="116" font-size="12" font-weight="700" fill="#D1FAE5">monte-carlo-transport</text>
+    <text x="34" y="132" font-size="10.5" fill="#94A3B8">13 Engines · 33 Tools · 6-Stage Physics Gate</text>
+
+    <text x="20" y="172" font-size="10.5" fill="#64748B">AI evolves. Physics &amp; open standards remain.</text>
+  </g>
+</svg>
